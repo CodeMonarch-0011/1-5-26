@@ -97,7 +97,7 @@ export function ContactPopup() {
         <BsX />
       </span>
 
-      <span className="popup-hdr">Reach James Lay </span>
+      <span className="popup-hdr">Reach Riley Green </span>
 
       <form onSubmit={handleSubmit}>
         <input
